@@ -1,0 +1,142 @@
+{
+  "project_info": {
+    "project_number": "378138520138",
+    "project_id": "vawc-alert",
+    "storage_bucket": "vawc-alert.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378138520138:android:0f0b1b7013a4c9877f54b3",
+        "android_client_info": {
+          "package_name": "com.example.vawc_alert_clean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378138520138-r6gc3k2jlfcquq0gp83juqpsl4pglui8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vawc_alert_clean",
+            "certificate_hash": "fe13a284afa0412d24e062b4330f569f1a9f0822"
+          }
+        },
+        {
+          "client_id": "378138520138-9dfpdqdp4333al1746tamjpib2po3vtf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVaquWTit433li7sgJ2Lk3lRi6fvr9ld8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378138520138-9dfpdqdp4333al1746tamjpib2po3vtf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378138520138-sv9j5i0t66romljoaolrnko1fmnavkp9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vawcAlertProj"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378138520138:android:221acad05f3b436f7f54b3",
+        "android_client_info": {
+          "package_name": "com.example.vawc_alert_proj"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378138520138-lr4og6c23f0ketv1ov16251boisqnueo.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.vawc_alert_proj",
+            "certificate_hash": "f1c8add76c0b7b9d390840033bf02195624fa767"
+          }
+        },
+        {
+          "client_id": "378138520138-9dfpdqdp4333al1746tamjpib2po3vtf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVaquWTit433li7sgJ2Lk3lRi6fvr9ld8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378138520138-9dfpdqdp4333al1746tamjpib2po3vtf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378138520138-sv9j5i0t66romljoaolrnko1fmnavkp9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vawcAlertProj"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378138520138:android:29b85879254aafc67f54b3",
+        "android_client_info": {
+          "package_name": "com.oblit.vawc_alert_clean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378138520138-aj534gkkn7b5nja9gkbnimdj15uo46eh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.oblit.vawc_alert_clean",
+            "certificate_hash": "fe13a284afa0412d24e062b4330f569f1a9f0822"
+          }
+        },
+        {
+          "client_id": "378138520138-9dfpdqdp4333al1746tamjpib2po3vtf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCVaquWTit433li7sgJ2Lk3lRi6fvr9ld8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378138520138-9dfpdqdp4333al1746tamjpib2po3vtf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378138520138-sv9j5i0t66romljoaolrnko1fmnavkp9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.vawcAlertProj"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
